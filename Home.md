@@ -30,14 +30,18 @@ root ---------------------------------
 
 ### HTML
 
-**When using a comment to indicate the end of an element, put the comment on the same line as the closing tag.**
+* **When using a comment to indicate the end of an element, put the comment on the same line as the closing tag.**
 
+    ```
 	</div><!-- /.menu__item__group -->
+    ```
 
-instead of:
+  instead of:
 
+    ```
 	</div>
 	<!-- /.menu__item__group -->
+    ```
 
 ### CSS
 
@@ -85,7 +89,7 @@ instead of:
 	}
     ```
 
-* Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. I know this can be tough especially when there are media queries involved — just try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
+* Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when there are media queries involved), but try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
 
 * Include a **_path-to-assets.scss file to define variables for locations of images, fonts, and other assets** used in your SCSS.
 
