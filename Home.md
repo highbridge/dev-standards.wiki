@@ -49,6 +49,7 @@ instead of:
 
 * **Put a blank line between rules** and **alphabetize all declarations** for consistency. Ignore vendor-specific prefixes for sorting purposes. However, multiple vendor-specific prefixes for a certain CSS property should be kept sorted (e.g. -moz prefix comes before -webkit). 
 
+    ```
 	html {
 		background: $color;
 	}
@@ -63,21 +64,26 @@ instead of:
 		text-align: center;
 		text-indent: 2em;
 	}
+    ```
 
 * **Use lowercase and separate words with hyphens** when naming selectors. Avoid camelcase.
 
 * **When listing multiple selectors, put each on its own line** for better readability. For example:
 
+    ```
 	.beer-desc, 
 	.beer-image {
 	    float: left;
 	}
+    ```
 
-instead of:
+  instead of:
 
+    ```
 	.beer-desc, .beer-image {
 	    float: left;
 	}
+    ```
 
 * Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. I know this can be tough especially when there are media queries involved — just try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
 
@@ -106,6 +112,7 @@ instead of:
 
 * **Use @extend and a silent class for clearfix** instead of putting empty containers in the HTML (http://blog.teamtreehouse.com/a-better-clearfix-with-sass)
 
+    ```
 	%clfx {
 		&:after, &:before {
 		content: " ";
@@ -115,6 +122,7 @@ instead of:
 	&:after { 
 		clear: both;
 	}
+    ```
 
 #### Typography
 
