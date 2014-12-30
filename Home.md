@@ -12,19 +12,36 @@ See the associated [repository](https://github.com/highbridge/dev-standards) for
 ### Folder Structure
 
 ```
-root ---------------------------------
-         |         |                 |
-        img      styles           scripts
-                   |                 |
-                -------              ---------------------------------------------------------
-                |     |              |           |                    |                      |
-               css   sass          main.js       ui                  app                   vendor
-                |      |                         |                    |                      |
-             main.css  |                    ------------     -------------------      ----------------
-                     main.scss              |    |     |     |        |        |      |      |       |
-                                        plugin1  |     |  component1  |        |   jquery    |       |
-                                              plugin2  |           component2  |          greensock  |
-                                                    plugin3                component3             bootstrap
+img
+
+fonts
+
+styles
+   |
+   |--css
+   |   └-- main.css
+   |
+   └--sass
+       └-- main.scss
+
+scripts
+  |
+  |--app
+  |   └-- component1.js
+  |
+  |--plugins
+  |    └-- plugin1.js
+  |
+  |--ui
+  |   └-- page.js
+  |
+  |--vendor
+  |    |-- jquery
+  |    |-- bootstrap
+  |    └-- greensock
+  |
+  |-- config.js
+  └-- main.js
         
 ```
 
