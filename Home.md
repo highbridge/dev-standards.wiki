@@ -1,7 +1,7 @@
 Highbridge Creative Development Standards
 -----------------------------------------
 
-This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should base their development on these standards as close possible.
+This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should follow these standards as close as possible.
 
 See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
@@ -72,7 +72,7 @@ scripts
 
 * **Use SCSS syntax** (not Sass) — it's easier to read and more flexible.
 
-* **Use box-sizing: border-box** for all elements. http://www.paulirish.com/2012/box-sizing-border-box-ftw
+* **Use [box-sizing: border-box](http://www.paulirish.com/2012/box-sizing-border-box-ftw)** for all elements.
 
 * **Put a blank line between rules** and **alphabetize all declarations** for consistency. Ignore vendor-specific prefixes for sorting purposes. However, multiple vendor-specific prefixes for a certain CSS property should be kept sorted (e.g. -moz prefix comes before -webkit). 
 
@@ -114,9 +114,13 @@ scripts
 
 * Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when there are media queries involved), but try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
 
+* **[Bourbon](http://bourbon.io)** is very useful for most projects.
+
+#### Variables
+
 * Include a **_path-to-assets.scss file to define variables for locations of images, fonts, and other assets** used in your SCSS.
 
-* **[Bourbon](http://bourbon.io)** is very useful for most projects.
+* **For color variables, use names that are [meaningful and easier to remember](http://bensmithett.com/stop-using-so-many-sass-variables/)**.
 
 #### Selectors/specificity
 
