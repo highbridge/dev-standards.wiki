@@ -5,6 +5,12 @@ This repository/wiki is used as a guide to the Highbridge Creative, Inc. develop
 
 See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
+## Git Workflow
+
+1. Clone the repository directly (do not fork)
+2. Work/branch off of the "dev" branch
+3. Push to "dev" when ready to display for staging (dev branch will autopull)
+
 ## Client Side
 
 * Permissions: folders (0755), files (0644)
