@@ -89,10 +89,10 @@ instead of:
 
 * **Avoid overly specific selectors,** as they make it harder to reuse or override styles. With most projects, it's likely we'll end up moving things around in the future or building out new sections that include similar elements. Selectors such as
 
-	.item-beer .beer-slider-left .beer-slider-pager
-	.leaders .leader-link .col-leader .circle-leader
+       .item-beer .beer-slider-left .beer-slider-pager
+	   .leaders .leader-link .col-leader .circle-leader
 
-are too reliant on their context within the HTML structure, overly powerful, and hard to reuse. As a general rule, selectors should be specific enough to prevent styles from affecting unintended elements, and no more specific than that. Use more generic selectors and add more classes to the markup if needed.
+  are too reliant on their context within the HTML structure, overly powerful, and hard to reuse. As a general rule, selectors should be specific enough to prevent styles from affecting unintended elements, and no more specific than that. Use more generic selectors and add more classes to the markup if needed.
 
 * **[Respect the global CSS namespace.](http://blog.kaelig.fr/post/44554267597/please-respect-the-global-css-namespace)**
 
