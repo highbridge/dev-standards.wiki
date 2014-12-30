@@ -1,7 +1,16 @@
-Welcome to the dev-standards wiki!
+Highbridge Creative Development Standards
+-----------------------------------------
 
-HTML
+This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should base their development on these standards as close possible.
 
-CSS
+See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
-JS
+## Client Side
+
+### HTML
+
+
+### CSS
+
+
+### JS
