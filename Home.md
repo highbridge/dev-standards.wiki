@@ -1,7 +1,7 @@
 Highbridge Creative Development Standards
 -----------------------------------------
 
-This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should base their development on these standards as close possible.
+This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should follow these standards as close as possible.
 
 See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
