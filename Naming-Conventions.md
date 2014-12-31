@@ -136,6 +136,7 @@
 #### Typography
 
 * When using web fonts, **use the correct fonts for bold and italic**. For example, if there's a separate file for the italic style of a font, use that with *font-style: normal* rather than the normal style of the font with *font-style: italic* (which creates a faux italic that doesn't look as nice).
+
 ### php
 
 * Comments
