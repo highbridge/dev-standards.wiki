@@ -7,15 +7,8 @@ See the associated [repository](https://github.com/highbridge/dev-standards) for
 
 * [Naming Conventions / Code Formatting](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
 * [Trello Lifecycle](https://github.com/highbridge/dev-standards/wiki/Trello-Lifecycle)
-* [Development Lifecycle](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle)
+* [SCRUM Development Lifecycle](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle)
 * [Git Conventions](https://github.com/highbridge/dev-standards/wiki/Git-Conventions)
-
-## Git Workflow
-
-1. Clone the repository directly (do not fork)
-2. Work/branch off of the "dev" branch
-3. For client side development: `grunt` can be used to watch sass and run a simple webserver at port 8080.
-3. Push to "dev" when ready to display for staging (dev branch will autopull)
 
 ## Client Side
 
