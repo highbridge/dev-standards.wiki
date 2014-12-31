@@ -35,7 +35,7 @@ The first iteration meeting will include:
 The first week iteration of development begins (first sprint).
 
 See:
-* [Development Naming Conventions](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions---Code-Format)
+* [Development Naming Conventions](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
 * [Git Conventions](https://github.com/highbridge/dev-standards/wiki/Git-Conventions)
 
 Note: There will also be a brief daily meeting to discuss:
