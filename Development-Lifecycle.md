@@ -24,8 +24,8 @@ _Note: for certain projects, use cases may need to be derived from the comps at 
 At the beginning of the sprint cycle (every 7–30 days), a "Sprint planning meeting" is held.
 
 The first iteration meeting will include:
-* determining development environment setup. See [Development Environment Setup](https://github.com/highbridge/internal/wiki/Development-Environment).
-* Trello setup (backlog/first sprint). See [Trello Lifecycle](https://github.com/highbridge/internal/wiki/Trello-Lifecycle)
+* determining development environment setup: (Vagrant/MAMP/Node)
+* Trello setup (backlog/first sprint). See [Trello Lifecycle](https://github.com/highbridge/dev-standards/wiki/Trello-Lifecycle)
 * Select what work is to be done
 * Prepare the Sprint Backlog that details the time it will take to do that work, with the entire team
 * Identify and communicate how much of the work is likely to be done during the current sprint
@@ -35,8 +35,8 @@ The first iteration meeting will include:
 The first week iteration of development begins (first sprint).
 
 See:
-* [Development Naming Conventions](https://github.com/highbridge/internal/wiki/Naming-Conventions---Code-Format)
-* [Git Conventions](https://github.com/highbridge/internal/wiki/Git-Conventions)
+* [Development Naming Conventions](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions---Code-Format)
+* [Git Conventions](https://github.com/highbridge/dev-standards/wiki/Git-Conventions)
 
 Note: There will also be a brief daily meeting to discuss:
 * What has been done since yesterday
@@ -55,7 +55,7 @@ Testing results may determine whether the code will need to be revisited in the 
 
 * Review the work that was completed and the planned work that was not completed
 * What went well during the sprint? What could be improved in the next sprint?
-* Show results to client (push to staging) if any completed work is available and can be displayed: _See [Project Migration](https://github.com/highbridge/internal/wiki/Project-Migration)_
+* Show results to client (push to staging) if any completed work is available and can be displayed: _If you are the project manager see [Project Migration](https://github.com/highbridge/internal/wiki/Project-Migration)_
 
 ### 10. Refine Reqs / Use Cases (backlog refinement)
 
