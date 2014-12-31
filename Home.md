@@ -51,7 +51,7 @@ scripts
 ### Development Golden Rules
 
 * Permissions: folders (0755), files (0644)
-* 3 whitespaces (no tabs!)
+* 4 whitespaces (no tabs!)
 * UTF-8 encoding (files/databases)
 * Use only unix line endings ("\n")
 * Clean code formatting, robust comments. ie. If a new developer needs to take over the project he/she should have no trouble picking up where you left off.
