@@ -92,7 +92,7 @@
 
 * Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when there are media queries involved), but try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
 
-* **[Bourbon](http://bourbon.io)** is very useful for most projects.
+* **[Bourbon](http://bourbon.io)** is very useful for most projects. If using the generic package.json/Gruntfile `npm install` will install node-bourbon, and `grunt` will auto compile scss using bourbon.
 
 #### Variables
 
