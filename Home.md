@@ -67,7 +67,7 @@ scripts
 * A singleton may be used for application code if there is data that should be kept private, but a plain object should be used for the UI namespace.
 * A main.js file will be loaded, which will initialize require.js, load all required files, and create the UI/app interactions.
 * When js is dependent on HTML classes, a new "js-xxxxx" class should be used on any html elements and no styles should be associated to these classes.
-* Any environment specific variables will need to be initialized in the HTMl and loaded via js (ie. {site_url} should be a "data-site-url" attribute on a high-level wrapper of the html).
+* Any environment specific variables will need to be initialized in the HTML and loaded via js (ie. {site_url} should be a "data-site-url" attribute on a high-level wrapper of the html).
 
 ## Server Side
 
