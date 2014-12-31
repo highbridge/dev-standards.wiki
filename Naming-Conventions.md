@@ -211,10 +211,10 @@
                             // else
                         }
 
-                        // shorthand
+                        // ternary operator
                         $some_var = isset($this_var) ? $this_var : $that_var
 
-                        // long shorthand
+                        // long ternary operator
                         $some_var = isset($this_is_a_long_var_name) && empty($another_long_var_name) ?
                                     ($this_var + $that_var + $another_var) / $divide_it :
                                     ($other_long_conditional + $other_long_conditional2) / $divide_that;
