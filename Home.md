@@ -9,6 +9,7 @@ See the associated [repository](https://github.com/highbridge/dev-standards) for
 
 1. Clone the repository directly (do not fork)
 2. Work/branch off of the "dev" branch
+3. For client side development: `grunt` can be used to watch sass and run a simple webserver at port 8080.
 3. Push to "dev" when ready to display for staging (dev branch will autopull)
 
 ## Client Side
