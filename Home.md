@@ -63,6 +63,7 @@ scripts
 #### JS
 * **Javascript is written as plain JS** (ie. no Coffeescript should be used)
 * 'use strict'; is good practice.
+* FunctionExpressions should "almost" always be used instead of FunctionDeclarations and should always end in a `;`.
 * Prototyped objects (classes) may be used for objects that may be inherited but should never be used as the main projects namespace.
 * A singleton may be used for application code if there is data that should be kept private, but a plain object should be used for the UI namespace.
 * A config.js file will be loaded, which will initialize require.js, load all required files, and create the UI/app interactions.
