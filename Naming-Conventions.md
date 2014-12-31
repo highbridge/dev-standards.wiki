@@ -17,8 +17,8 @@
   * __"v1.0.3"__
 
 * directories
-  * lowercase, underscores replace whitespace, (if code permissions 0755)
-  * __"directory_name"__
+  * lowercase, hyphens replace whitespace, (if code permissions 0755)
+  * __"directory-name"__
 
 * files
   * lowercase, hyphens replace whitespace, lowercase extensions, (if code permissions 0644)
