@@ -7,6 +7,7 @@ See the associated [repository](https://github.com/highbridge/dev-standards) for
 
 * [Naming Conventions / Code Formatting](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
 * [Trello Lifecycle](https://github.com/highbridge/dev-standards/wiki/Trello-Lifecycle)
+* [Development Lifecycle](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle)
 
 ## Git Workflow
 
