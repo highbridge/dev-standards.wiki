@@ -27,10 +27,16 @@ The Sprint Planning column contains two types of cards.
 
 ## Current Sprint
 
-Once the Project Manager and Lead Developer decide that a sprint will include a specific card, that card will be moved into the Current Sprint column.
+Once the Project Manager and Lead Developer decide that a sprint will include a specific card and the developer has officially started development on said card, the card will be moved into the Current Sprint column.
 
-Cards will remain in this column until they are completed, reviewed, and acceptance tested as "Done"
+Cards will remain in this column until they are completed, and acceptance tested as "Done".
+
+## QA / Requires Review
+
+Once development is complete on a card, and the code has been acceptance tested, the card is moved to requires review. At this point, the developer should comment on the card summarizing the work done and what is required for testing. The developer should reference the project manager in the comment to be sure they are aware of the development progress.
+
+Here the project manager and any additional team members required will further test and review the code before moving the card to complete.
 
 ## Done
 
-Completed cards go in this column
+Completed cards go in this column.
