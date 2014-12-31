@@ -1,4 +1,4 @@
-The flexible scrum lifecycle model in place follows this procedure:
+The [flexible scrum lifecycle model](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle) in place follows this procedure:
 
 ## Design - Non Web / App
 
