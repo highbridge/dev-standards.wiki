@@ -6,8 +6,8 @@ This repository/wiki is used as a guide to the Highbridge Creative, Inc. develop
 See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
 * [Naming Conventions / Code Formatting](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
-* [Trello Lifecycle](https://github.com/highbridge/dev-standards/wiki/Trello-Lifecycle)
 * [SCRUM Development Lifecycle](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle)
+* [Trello Lifecycle](https://github.com/highbridge/dev-standards/wiki/Trello-Lifecycle)
 * [Git Conventions](https://github.com/highbridge/dev-standards/wiki/Git-Conventions)
 
 ## Client Side
