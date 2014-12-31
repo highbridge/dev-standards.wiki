@@ -5,6 +5,8 @@ This repository/wiki is used as a guide to the Highbridge Creative, Inc. develop
 
 See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
 
+[Naming Conventions / Code Formatting](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
+
 ## Git Workflow
 
 1. Clone the repository directly (do not fork)
