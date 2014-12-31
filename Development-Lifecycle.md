@@ -55,7 +55,7 @@ Testing results may determine whether the code will need to be revisited in the 
 
 * Review the work that was completed and the planned work that was not completed
 * What went well during the sprint? What could be improved in the next sprint?
-* Show results to client (push to staging) if any completed work is available and can be displayed: _If you are the project manager see [Project Migration](https://github.com/highbridge/internal/wiki/Project-Migration)_
+* Show results to client (push to staging) if any completed work is available and can be displayed: _If you are the project manager see [Project Migration](https://github.com/highbridge/internal/wiki/Project-Environments)_
 
 ### 10. Refine Reqs / Use Cases (backlog refinement)
 
@@ -74,7 +74,7 @@ The progress is reviewed by the project manager and developers to determine if a
 * Determine if anything has been left out
 * Final testing (AD Hoc / Unit)
 * Final review with project manager/client (staging)
-* Prepare production environment: _See [Project Migration](https://github.com/highbridge/internal/wiki/Project-Migration)_
+* Prepare production environment: _See [Project Migration](https://github.com/highbridge/internal/wiki/Project-Environments)_
 
 ### 13. Production State
 
