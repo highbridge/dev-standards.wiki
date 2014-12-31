@@ -46,6 +46,11 @@ v1.0.1
 
 # Workflow
 
+1. Clone the repository directly (do not fork)
+2. Work/branch off of the "dev" branch
+3. For client side development: `grunt` can be used to watch sass and run a simple connect webserver at port 8080.
+3. Push to "dev" when ready to display for staging (dev branch will autopull)
+
 ## Pulling / Merging
 Pulling code should "almost" always be done with a rebase. This allows for the correct chronological order of commits and keeps any "merge" messages out of the repository.
 
