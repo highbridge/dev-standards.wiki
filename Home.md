@@ -63,7 +63,7 @@ scripts
 #### JS
 * **Javascript is written as plain JS** (ie. no Coffeescript should be used)
 * 'use strict'; is good practice.
-* FunctionExpressions should "almost" always be used instead of FunctionDeclarations and should always end in a `;`.
+* FunctionExpressions should "almost" always be used instead of FunctionDeclarations and should always end in a `;` (if you fully understand javascript "hoisting" you can ignore this).
 * Prototyped objects (classes) may be used for objects that may be inherited but should never be used as the main projects namespace.
 * A singleton may be used for application code if there is data that should remain private, but a plain object should be used for the UI namespace.
 * For more detail / information on the above 3 items read **[this](http://addyosmani.com/resources/essentialjsdesignpatterns/book)**.
