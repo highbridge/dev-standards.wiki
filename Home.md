@@ -65,7 +65,8 @@ scripts
 * 'use strict'; is good practice.
 * FunctionExpressions should "almost" always be used instead of FunctionDeclarations and should always end in a `;`.
 * Prototyped objects (classes) may be used for objects that may be inherited but should never be used as the main projects namespace.
-* A singleton may be used for application code if there is data that should be kept private, but a plain object should be used for the UI namespace.
+* A singleton may be used for application code if there is data that should remain private, but a plain object should be used for the UI namespace.
+* For more detail / information on the above 3 items read **[this](http://addyosmani.com/resources/essentialjsdesignpatterns/book)**.
 * A config.js file will be loaded, which will initialize require.js, load all required files, and create the UI/app interactions.
 * When js is dependent on HTML classes, a new **"js-xxxxx"** class should be used on any html elements and no styles should be associated to these classes.
 * Any environment specific variables will need to be initialized in the HTML and loaded via js (ie. if using Expression Engine {site_url} should be a "data-site-url" attribute on a high-level wrapper of the html).
