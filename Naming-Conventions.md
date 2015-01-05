@@ -117,6 +117,12 @@
 
 * **Don't use !important** unless absolutely necessary. 
 
+#### Units
+
+* **Font-size:** Use *rem* and/or *em* for font sizes whenever possible. Avoid using *px* for font-size.
+
+* **Line-height:** In most cases, units should not be used, just a number. For example, use *line-height: 1.4* instead of *line-height: 1.4em*.
+
 #### Clearing floats
 
 * **Use @extend and a silent class for clearfix** instead of putting empty containers in the HTML (http://blog.teamtreehouse.com/a-better-clearfix-with-sass)
