@@ -26,7 +26,7 @@
 
 ## Code
 
-* 3 spaces for tabs (don't use tabs!)
+* 4 spaces for tabs (don't use tabs!)
 * Clean spacing, robust comments, and good variable names
 
 ### HTML
