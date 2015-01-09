@@ -17,17 +17,24 @@ Avoid unmeaningful messages: ie. “erggg…”, “misc changes”, “changed 
 _small commit:_
 Short and to the point.
 
-`git commit -m ‘Quick explanation of commit’`
+`git commit -m 'Quick explanation of commit'`
 
 _large commit:_
-Using $ allows for new lines in a commit message. A large commit message should contain an overview on the first line, followed by a hyphen list of changes.
-   
+Using $ allows for new lines in a commit message. A large commit message should contain an overview on the first line, followed by a hyphen list of changes. Or simply use `git commit` without specifying a -m flag.
+
+For example:
+`git commit -m $'Changed this major component: \n - modified function x \n - modified function y'`
+
+or simply:
+`git commit`
+
+would equate to:
+
+```
 Changed this major component:
-	- modified function x
-            - modified function y
-            - changed this to fix that
-  
-`git commit -m $’Overview of commit: \n -changed this on line x \n - changed component y’`
+    - modified function x
+    - modified function y
+```
 
 #### Tags
 Versions will always be in the format of vx.x.x ie. “v1.0.0”. When creating the version message, the version will be the heading, and will be underlined by a series of hyphens “-----”. The message should contain a comma delimited list of changes followed by which issues were resolved (if any).
@@ -74,8 +81,10 @@ Commits should be made in short to medium intervals. It is best to avoid a commi
 ## Branching / Tagging
 All production ready code will be on the master branch. All code in a development state will be on the dev branch. For more complex projects with large components of the application that might be worked on simultaneously, a new branch with a descriptive name followed by the Trello Card id for the feature will be used. Ex: feature-branch-127.
 
+For staging purposes, a stage branch will be used. Any commits pushed to the stage branch will trigger a Github webhook and merge the commit to the stage branch on the staging server. If multiple components are being staged, coordination should be handled by the project lead.
+
 Tags will be determined by the project lead, but should follow the basic convention of: x.x.x.
-For example, first release will be 1.0.0 if a small hotfix or a patch is required the release should increment to 1.0.1. If a new major feature has been added, the release should increment to 1.1.0. If a significant change has been made to the code base ( ie. a revamp of the UI), the release will be incremented to 2.0.0.
+For example, first release will be 1.0.0 if a small hotfix or a patch is required the release should increment to 1.0.1. If a new minor feature has been added, the release should increment to 1.1.0. If a major change has been made to the code base ( ie. a revamp of the UI), the release will be incremented to 2.0.0.
 
 Dev should always remain ahead of Master, unless an emergency hotfix/patch is required on a production environment - if this happens, a new hotifx/patch branch will be created off of master, then merged back into master. The hotfix branch can then be merged back to dev to ensure dev and master never diverge.
 
