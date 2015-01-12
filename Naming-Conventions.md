@@ -92,13 +92,43 @@
 
 * Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when there are media queries involved), but try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
 
+#### Bourbon
+
 * **[Bourbon](http://bourbon.io)** is very useful for most projects. If using the generic package.json/Gruntfile `npm install` will install node-bourbon, and `grunt` will auto compile scss using bourbon.
+
+* If using Bourbon, take advantage of the available mixins/add-ons as much as possible to keep your SCSS uncluttered and to handle vendor prefixes. For example:
+
+    ```
+  .element {
+      @include backface-visibility(hidden);
+      @include position(absolute, 0 0 null null);
+      @include transition(color .4s ease);
+  }
+    ```
+
+  instead of:
+
+    ```
+  .element {
+      -moz-backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      position: absolute;
+      right: 0;
+      top: 0;
+      -moz-transition: color .4s ease;
+      -webkit-transition: color .4s ease;
+      transition: color .4s ease;
+  }
+
+
 
 #### Variables
 
 * Include a **_path-to-assets.scss file to define variables for locations of images, fonts, and other assets** used in your SCSS.
 
 * **For color variables, use names that are [meaningful and easier to remember](http://bensmithett.com/stop-using-so-many-sass-variables/)**.
+* **For color variables, use names that are [meaningful and easier to remember](http://bensmithett.com/stop-using-so-many-sass-variables/)**. 
 
 #### Selectors/specificity
 
