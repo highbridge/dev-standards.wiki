@@ -99,29 +99,28 @@
 * If using Bourbon, take advantage of the available mixins/add-ons as much as possible to keep your SCSS uncluttered and to handle vendor prefixes. For example:
 
     ```
-  .element {
-      @include backface-visibility(hidden);
-      @include position(absolute, 0 0 null null);
-      @include transition(color .4s ease);
-  }
+    .element {
+        @include backface-visibility(hidden);
+        @include position(absolute, 0 0 null null);
+        @include transition(color .4s ease);
+    }
     ```
 
   instead of:
 
     ```
-  .element {
-      -moz-backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-      backface-visibility: hidden;
-      position: absolute;
-      right: 0;
-      top: 0;
-      -moz-transition: color .4s ease;
-      -webkit-transition: color .4s ease;
-      transition: color .4s ease;
-  }
-
-
+    .element {
+        -moz-backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        position: absolute;
+        right: 0;
+        top: 0;
+        -moz-transition: color .4s ease;
+        -webkit-transition: color .4s ease;
+        transition: color .4s ease;
+    }
+    ```
 
 #### Variables
 
