@@ -139,6 +139,28 @@
 
   are too reliant on their context within the HTML structure, overly powerful, and hard to reuse. As a general rule, selectors should be specific enough to prevent styles from affecting unintended elements, and no more specific than that. Use more generic selectors and add more classes to the markup if needed.
 
+* **Avoid repeating styles** whenever possible. In the following example, the two selectors have very similar styles, but are too specific to be reused, so several lines of CSS are repeated. A better solution would be to create a class (e.g. *.button*) that can be used more widely and modified for specific variations if needed.
+
+    ```
+    .widget ul li a {
+        border: 4px solid blue;
+        color: blue;
+        display: block;
+        font-size: 3.6rem;
+        padding: 0.2rem 1.9rem 0.3rem;
+        text-transform: uppercase;
+    }
+
+    .article .read-more {
+        border: 4px solid blue;
+        color: blue;
+        display: inline-block;
+        font-size: 3.6rem;
+        padding: 1rem 2rem;
+        text-transform: uppercase;
+    }
+    ```
+
 * **[Respect the global CSS namespace.](http://blog.kaelig.fr/post/44554267597/please-respect-the-global-css-namespace)**
 
 * **Use classes, not IDs, for CSS selectors.**
