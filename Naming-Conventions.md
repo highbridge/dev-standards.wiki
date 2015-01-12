@@ -127,7 +127,6 @@
 * Include a **_path-to-assets.scss file to define variables for locations of images, fonts, and other assets** used in your SCSS.
 
 * **For color variables, use names that are [meaningful and easier to remember](http://bensmithett.com/stop-using-so-many-sass-variables/)**.
-* **For color variables, use names that are [meaningful and easier to remember](http://bensmithett.com/stop-using-so-many-sass-variables/)**. 
 
 #### Selectors/specificity
 
