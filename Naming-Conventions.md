@@ -95,7 +95,7 @@
 
 #### Mobile first
 
-* Whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure your CSS with mobile-first principles in mind** Use *min-width* media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
+* Whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure your CSS with mobile-first principles in mind.** Use *min-width* media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
 
   **Do this:**
 
