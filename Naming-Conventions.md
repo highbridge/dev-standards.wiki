@@ -73,7 +73,7 @@
 
 * **Use lowercase and separate words with hyphens** when naming selectors. Avoid camelcase.
 
-* **When listing multiple selectors, put each on its own line** for better readability. For example:
+* **When listing multiple selectors, put each on its own line** for better readability.
 
     ```
 	.beer-desc, 
@@ -91,6 +91,42 @@
     ```
 
 * Ideally, **don't nest blocks of SCSS longer than ~50 lines.** It becomes confusing when it doesn't fit on one screen and you can't see the parent selector without scrolling. Sometimes it can't be avoided (especially when there are media queries involved), but try to think about whether something really needs to be nested, or if there's a cleaner/less specific way to accomplish it.
+
+
+#### Mobile first
+
+* Whenever it makes sense to do so (i.e. when the mobile version requires fewer rules), **structure your CSS with mobile-first principles in mind** Use *min-width* media queries to add/change styles as the viewport size increases, rather than removing styles as the viewport shrinks.
+
+  **Do this:**
+
+    ```
+  .module {
+      background: #333;
+      height: 300px;
+      @media (min-width: 768px) {
+        border: 1px solid #fff;
+        float: left;
+        width: 25%;
+      }
+  }
+    ```
+
+  **Not this:**
+
+    ```
+  .module {
+      background: #333;
+      border: 1px solid #fff;
+      float: left;
+      height: 300px;
+      width: 25%;
+      @media (max-width: 767px) {
+        border: 0 none;
+        float: none;
+        width: auto;
+      }
+  }
+    ```
 
 #### Bourbon
 
