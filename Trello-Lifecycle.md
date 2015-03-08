@@ -34,9 +34,9 @@ All visual design related tasks and documents related to them. This includes the
 
 All development tasks, this includes feature requests, planning/use cases, and any task that will ultimately be moved to sprint.
 
-* Planning / Overview
-* Feature Requests
-* Task "x" (a specific feature waiting for development). Depending on scope, these tasks may become git feature "branch".
+* Planning / Overview: Diagrams, Use Cases, Access Information, etc.
+* Feature Requests: Each request should be a new list with a descriptive title.
+* Task "x": A specific feature waiting for development. Depending on scope, these tasks may become git feature "branch".
 
 ## Sprint
 
