@@ -1,5 +1,11 @@
 The [flexible scrum lifecycle model](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle) in place follows this procedure:
 
+**Card Labels**
+* Green: static (this card should never move from this list)
+* Orange: content
+* Blue: design
+* Red: development
+
 ## Overview / Planning
 
 Basic project information / Overview. 
