@@ -1,42 +1,51 @@
 The [flexible scrum lifecycle model](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle) in place follows this procedure:
 
-## Design - Non Web / App
+## Overview / Planning
 
-Tasks that require input from the design team that does not require involvement in the Development lifecycle fall into this category.
+Basic project information / Overview. 
 
-## Design / UI 
+ * Project Scope
+ * Client Contacts
+ * Deadlines / Roadmap
+ * Access Information / Credentials
 
-The design and UI teams will largely focus on the checklist represented as cards on the Design / UI Tasks list on the project page.
+## Content
 
-Additionally, if at some point additional design / UI input or collaboration is required, cards elsewhere in the lifecycle may be flagged as requiring further attention.
+All content/assets for the site. This includes content provided by the client via any source (email, dropbox, drive, etc.) as well as content created internally.
 
-As comps are completed, the Project Manager and Lead Developer will determine the use cases for the project and move them into the Product Backlog
+* Dropbox
+* Google Docs
+* PDF
+* Email: Log of emails that contained attached content.
+* Audit: Initial audit of assets/copy. (web-crawled/manually aggregated).
+* Change Request Log: Client requested changes are logged here.
 
-## Product Backlog
+## Design
 
-The Product Backlog contains all user stories that need to be implemented by the development team at some point. 
+All visual design related tasks and documents related to them. This includes the creative brief and any brand assets.
 
-Once adequately fleshed out, cards from the Product Backlog are moved into the Sprint Planning column.
+* Creative Brief
+* Brand Assets
+* UX / UI
+* Print Based Projects
+* Environmental Projects
 
-## Sprint Planning
+## Development
 
-The Sprint Planning column contains two types of cards.
+All development tasks, this includes feature requests, planning/use cases, and any task that will ultimately be moved to sprint.
 
-1. User story cards can be placed in this column when they are being considered for the upcoming sprint. During a sprint, cards that become relevant can be "staged" in this column until it is assigned to a given sprint.
-2. General planning cards, such as flowcharts and (software) design artifacts (UML, sequence diagrams, etc.)
+* Planning / Overview
+* Feature Requests
+* Task "x" (a specific feature waiting for development). Depending on scope, these tasks may become git feature "branch".
 
-## Current Sprint
+## Sprint
 
-Once the Project Manager and Lead Developer decide that a sprint will include a specific card and the developer has officially started development on said card, the card will be moved into the Current Sprint column.
+Development / Design tasks that are currently **In Progress**. Tasks that are not being actively worked on should never be in this list.
 
-Cards will remain in this column until they are completed, and acceptance tested as "Done".
+## Testing / Review
 
-## QA / Requires Review
+Once development is complete on a task, and has been acceptance tested, the card is moved to Testing / Review. At this point, the developer/designer should comment on the card summarizing the work done and what is required for testing/review.
 
-Once development is complete on a card, and the code has been acceptance tested, the card is moved to requires review. At this point, the developer should comment on the card summarizing the work done and what is required for testing. The developer should reference the project manager in the comment to be sure they are aware of the development progress.
+## Complete
 
-Here the project manager and any additional team members required will further test and review the code before moving the card to complete.
-
-## Done
-
-Completed cards go in this column.
+Fully tested / reviewed and pushed to production tasks.
