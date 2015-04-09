@@ -20,15 +20,9 @@ Short and to the point.
 `git commit -m 'Quick explanation of commit'`
 
 _large commit:_
-Using $ allows for new lines in a commit message. A large commit message should contain an overview on the first line, followed by a hyphen list of changes. Or simply use `git commit` without specifying a -m flag.
+Use `git commit` without specifying a -m flag.
 
-For example:
-`git commit -m $'Changed this major component: \n - modified function x \n - modified function y'`
-
-or simply:
-`git commit`
-
-would equate to:
+Then in the text editor:
 
 ```
 Changed this major component:
