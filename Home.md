@@ -12,7 +12,7 @@ See the associated [repository](https://github.com/highbridge/dev-standards) for
 
 ## Client Side
 
-**DEPRECATED! We have moved to Browserify/gulp.js but haven't had a chance to update the docs. Anything non-require.js is still relevant. [See the migration notes](https://github.com/highbridge/dev-standards/wiki/Gulp-&-Browserify-Migration.)**
+**DEPRECATED! We have moved to Browserify/gulp.js but haven't had a chance to update the docs. Anything non-require.js is still relevant. [See the migration notes](https://github.com/highbridge/dev-standards/wiki/Gulp-&-Browserify-Migration)**
 
 ### Folder Structure
 
