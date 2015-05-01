@@ -10,7 +10,22 @@ In order to avoid complicated shims and dependency issues, all 3rd party scripts
 
 
 # Getting Started
-First, you'll need to have node.js and npm installed on your system. Once you have npm, installing gulp from the command line is easy:
+First, you'll need to have node.js and npm installed on your system. 
+
+If on a mac, you can install npm using homebrew (note: to use homebrew you will need the XCode command line tools installed):
+
+Install homebrew using ruby:
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Install npm using brew:
+
+```
+brew install npm
+```
+
+Once you have npm, installing gulp from the command line is easy:
 
 ```
 sudo npm install -g gulp
