@@ -3,7 +3,7 @@ Highbridge Creative Development Standards
 
 This repository/wiki is used as a guide to the Highbridge Creative, Inc. development standards. All developers/contractors should follow these standards as close as possible.
 
-See the associated [repository](https://github.com/highbridge/dev-standards) for example code.
+See the associated [repository](https://github.com/highbridge/dev-standards) for example code. Or view it in action [here](http://highbridge.github.io/).
 
 * [Naming Conventions / Code Formatting](https://github.com/highbridge/dev-standards/wiki/Naming-Conventions)
 * [SCRUM Development Lifecycle](https://github.com/highbridge/dev-standards/wiki/Development-Lifecycle)
