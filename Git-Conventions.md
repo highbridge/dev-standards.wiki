@@ -49,7 +49,6 @@ v1.0.1
 
 1. Clone the repository directly (do not fork)
 2. Work/branch off of the "dev" branch
-3. For client side development: `grunt` can be used to watch sass and run a simple connect webserver at port 8080.
 3. Push to "dev" when ready to display for staging (dev branch will autopull)
 
 ## Pulling / Merging
