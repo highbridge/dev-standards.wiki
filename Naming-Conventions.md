@@ -207,7 +207,7 @@
 
 * **Font-size:** Use *rem* and/or *em* for font sizes whenever possible. Avoid using *px* for font-size.
 
-* **Line-height:** In most cases, units should not be used, just a number. For example, use *line-height: 1.4* instead of *line-height: 1.4em*.
+* **Line-height:** In most cases, units should not be used, just a number. For example, use *line-height: 1.4* instead of *line-height: 1.4em*. [(Reference)](http://tzi.fr/css/line-height-units)
 
 #### Clearing floats
 
