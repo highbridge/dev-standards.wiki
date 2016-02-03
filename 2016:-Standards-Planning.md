@@ -10,7 +10,7 @@ This wiki is the documentation for HighBridge Creative's development process. Th
 - Node
 
 ## Development Environments
-> *Main article: [Development Environments](https://github.com/highbridge/dev-standards/wiki/2016:-Development-Environments)
+> *Main article: [Development Environments](https://github.com/highbridge/dev-standards/wiki/2016:-Development-Environments)*
 
 
 ## Directory Structure
