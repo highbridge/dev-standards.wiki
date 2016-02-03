@@ -1,3 +1,0 @@
-*This is a temporary page for refining our development standards before replacing the current home page.*
-
-This wiki is the documentation for HighBridge Creative's development process. The code in this repository is an example of these standards in practice and should be used as a template whenever a new project is started. This wiki assumes you are familiar with client-side development (HTML, CSS, and JavaScript) and is not intended to be a comprehensive educational guide.
