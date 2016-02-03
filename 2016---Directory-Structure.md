@@ -1,0 +1,1 @@
+This page explains all of the directory structure decisions we've made.
