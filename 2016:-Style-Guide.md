@@ -1,6 +1,9 @@
-Use allman
-Use 4 spaces
-Don't use tabs
+## Tabs?
+- Use 4 spaces
+- Don't use tabs
+
+# When Programming
+- Use allman
 
 ```
 function()
@@ -8,3 +11,6 @@ function()
     // Like this
 }
 ```
+
+# When CSSing
+// todo
